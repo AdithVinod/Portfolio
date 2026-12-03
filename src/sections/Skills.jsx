@@ -15,6 +15,9 @@ import {
   SiGithub,
   SiRedux,
   SiLinux,
+  SiFigma,
+  SiPostman,
+  SiFirebase,
 } from "react-icons/si";
 
 import { FaCss3Alt } from "react-icons/fa";
@@ -89,8 +92,11 @@ function Skills() {
       title: "Tools & Technologies",
       subtitle: "Building efficiently",
       skills: [
+        { name: "Postman", icon: SiPostman, color: "#FF6C37" },
         { name: "Git", icon: SiGit, color: "#F05032" },
         { name: "GitHub", icon: SiGithub, color: "#FFFFFF" },
+        { name: "Figma", icon: SiFigma, color: "#F24E1E" },
+        { name: "Firebase", icon: SiFirebase, color: "#FFCA28" },
         { name: "VS Code", iconify: "logos:visual-studio-code" },
         { name: "Linux", icon: SiLinux, color: "#FCC624" },
       ],
